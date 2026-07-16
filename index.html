@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Três Torres Cervejaria — Cerveja Artesanal Premiada | João Neiva, ES</title>
+  <meta name="description" content="Três Torres Cervejaria: cerveja artesanal capixaba premiada. Mais de 24 prêmios nacionais e internacionais. Nota 4,8 no Google. Visite a Cozinha de Fogo em João Neiva-ES." />
+  <meta name="theme-color" content="#0f0b06" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Três Torres Cervejaria — Cerveja Artesanal Premiada" />
+  <meta property="og:description" content="Fundada por três irmãos em João Neiva-ES. Mais de 24 prêmios. Nota 4,8 no Google com 511 avaliações." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/neipa.jpg" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <link rel="icon" href="assets/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a href="#top" class="brand" aria-label="Três Torres — início">
+        <img class="logo-img" src="assets/logo.jpg" alt="" aria-hidden="true" />
+        <span class="brand-text">
+          <strong>TRÊS TORRES</strong>
+          <small>Cervejaria Artesanal</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#historia">História</a>
+        <a href="#premios">Prêmios</a>
+        <a href="#cervejas">Cervejas</a>
+        <a href="#cozinha">Cozinha de Fogo</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#visite" class="nav-cta">Visite-nos</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-grain" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <p class="eyebrow reveal">João Neiva · Espírito Santo · desde 2019</p>
+        <h1 class="reveal">
+          A cerveja que<br /><span class="accent">carrega três nomes</span>
+        </h1>
+        <p class="hero-sub reveal">
+          Nascida do sonho de três irmãos, a Três Torres transformou uma pequena
+          cidade capixaba em terra de cervejas premiadas mundo afora.
+          Mais de <strong>24 prêmios</strong> nacionais e internacionais.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#cervejas" class="btn btn-primary">Conheça as cervejas</a>
+          <a href="#visite" class="btn btn-ghost">Onde nos encontrar</a>
+        </div>
+
+        <div class="hero-badges reveal" aria-label="Reconhecimentos">
+          <div class="hbadge"><strong>4,8 ★</strong><span>511 avaliações no Google</span></div>
+          <div class="hbadge"><strong>Melhor</strong><span>Cervejaria do ES</span></div>
+          <div class="hbadge"><strong>Ouro</strong><span>Brasil Beer Cup</span></div>
+          <div class="hbadge"><strong>Best of Show</strong><span>Hop Lager</span></div>
+        </div>
+      </div>
+
+      <div class="hero-video-frame reveal">
+        <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-poster.jpg" aria-hidden="true">
+          <source src="assets/hero.mp4" type="video/mp4" />
+        </video>
+        <span class="hero-video-badge">Hop Red · American Red Ale</span>
+      </div>
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <a href="#historia" class="scroll-cue" aria-label="Rolar para baixo">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Cerveja Artesanal Capixaba</span><span>✦</span>
+      <span>Concurso Brasileiro de Cervejas — Ouro</span><span>✦</span>
+      <span>Brasil Beer Cup 2023</span><span>✦</span>
+      <span>Direto da Fábrica</span><span>✦</span>
+      <span>Cerveja Artesanal Capixaba</span><span>✦</span>
+      <span>Concurso Brasileiro de Cervejas — Ouro</span><span>✦</span>
+      <span>Brasil Beer Cup 2023</span><span>✦</span>
+      <span>Direto da Fábrica</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- ===== HISTÓRIA ===== -->
+  <section class="story" id="historia">
+    <div class="story-grid">
+      <div class="story-media reveal">
+        <img class="story-img" src="assets/prateleira.jpg" alt="Growlers e caixas de cerveja Três Torres em exposição na cervejaria" />
+        <div class="story-stamp">
+          <strong>Est.</strong><span>2019</span>
+        </div>
+      </div>
+
+      <div class="story-text reveal">
+        <p class="section-eyebrow">Nossa história</p>
+        <h2>De um sobrenome italiano<br />para o mapa da cerveja</h2>
+        <p>
+          Em novembro de 2019, os irmãos <strong>Vagner, Regina e Fabrício Torri</strong>
+          apostaram numa ideia grande em uma cidade pequena. O nome
+          <em>Três Torres</em> homenageia o sobrenome italiano da família — e as
+          três pessoas que colocaram João Neiva no mapa cervejeiro do Brasil.
+        </p>
+        <p>
+          Começamos produzindo poucos milhares de litros por mês. Hoje, seguindo
+          as escolas <strong>americana e inglesa</strong>, chegamos a dezenas de
+          milhares de litros — sempre com um princípio: crescer de forma orgânica,
+          saudável e sem abrir mão da qualidade.
+        </p>
+        <blockquote>
+          "Quando o cliente vem ao nosso espaço provar a cerveja, ele está
+          provando um produto fresquíssimo, praticamente direto da fábrica."
+          <cite>— Fabrício Torri, sócio-fundador</cite>
+        </blockquote>
+
+        <div class="story-stats">
+          <div><strong>+24</strong><span>prêmios em um único ano</span></div>
+          <div><strong>3</strong><span>irmãos, uma paixão</span></div>
+          <div><strong>~70km</strong><span>de Vitória, no coração capixaba</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRÊMIOS ===== -->
+  <section class="awards" id="premios">
+    <div class="section-head reveal">
+      <p class="section-eyebrow light">Reconhecimento</p>
+      <h2>Premiada onde a cerveja é levada a sério</h2>
+      <p class="section-lead">
+        Com apenas cinco meses de vida, veio a primeira medalha. De lá pra cá,
+        foram dezenas — no Brasil e no exterior.
+      </p>
+    </div>
+
+    <div class="awards-grid">
+      <article class="award-card reveal">
+        <span class="medal gold">Ouro</span>
+        <h3>Hop Lager</h3>
+        <p>Best of Show — Cerveja Lupulada, no Brasil Beer Cup.</p>
+      </article>
+      <article class="award-card reveal">
+        <span class="medal gold">Ouro</span>
+        <h3>Hop Red</h3>
+        <p>American Red Ale — e 4ª melhor cerveja geral do concurso.</p>
+      </article>
+      <article class="award-card reveal">
+        <span class="medal gold">Ouro</span>
+        <h3>Acadiana</h3>
+        <p>New England IPA premiada no Concurso Brasileiro de Cervejas.</p>
+      </article>
+      <article class="award-card reveal">
+        <span class="medal silver">Prata</span>
+        <h3>Johnny IPA</h3>
+        <p>Uma IPA de personalidade forte, medalhista nacional.</p>
+      </article>
+      <article class="award-card reveal">
+        <span class="medal silver">Prata</span>
+        <h3>Nature Brut</h3>
+        <p>Brut IPA moderna, seca e elegante.</p>
+      </article>
+      <article class="award-card reveal">
+        <span class="medal bronze">Bronze</span>
+        <h3>Jacu</h3>
+        <p>Imperial Stout com café arábica capixaba.</p>
+      </article>
+    </div>
+
+    <p class="awards-note reveal">
+      Eleita a <strong>melhor cervejaria do Espírito Santo</strong> no 14º Concurso
+      Brasileiro de Cervejas · Medalhas na Copa Cerveja Brasil · Reconhecimento
+      internacional em premiações do setor.
+    </p>
+  </section>
+
+  <!-- ===== CERVEJAS ===== -->
+  <section class="beers" id="cervejas">
+    <div class="section-head reveal">
+      <p class="section-eyebrow">Nossa linha</p>
+      <h2>Cervejas que valem a viagem</h2>
+      <p class="section-lead">
+        Das IPAs vibrantes às cervejas escuras encorpadas. Cada lata é uma obra
+        de arte — por dentro e por fora.
+      </p>
+    </div>
+
+    <div class="beers-grid">
+      <article class="beer-card reveal">
+        <img class="beer-img" src="assets/neipa.jpg" alt="Taça de Acadiana New England IPA" />
+        <div class="beer-body">
+          <div class="beer-head"><h3>Acadiana</h3><span class="beer-abv">New England IPA</span></div>
+          <p>Tropical, macia e turva. Nossa NEIPA medalhista, cheia de aroma.</p>
+        </div>
+      </article>
+      <article class="beer-card reveal">
+        <img class="beer-img" src="assets/chopp-lager.jpg" alt="Caneca de Hop Lager" />
+        <div class="beer-body">
+          <div class="beer-head"><h3>Hop Lager</h3><span class="beer-abv">India Pale Lager</span></div>
+          <p>Refrescância de lager com o caráter lupulado de uma IPA. Best of Show.</p>
+        </div>
+      </article>
+      <article class="beer-card reveal">
+        <img class="beer-img" src="assets/latas.jpg" alt="Latas Três Torres: Hop Red, Galaxy Attack e Acadiana" />
+        <div class="beer-body">
+          <div class="beer-head"><h3>Hop Red</h3><span class="beer-abv">American Red Ale</span></div>
+          <p>Malte tostado e lúpulo em equilíbrio. Ouro e top 4 nacional.</p>
+        </div>
+      </article>
+      <article class="beer-card reveal">
+        <img class="beer-img" src="assets/black-ipa.jpg" alt="Copo de Hako Double Black IPA" />
+        <div class="beer-body">
+          <div class="beer-head"><h3>Hako</h3><span class="beer-abv">Double Black IPA</span></div>
+          <p>Escura e intensa, unindo o corpo de uma stout ao amargor da IPA.</p>
+        </div>
+      </article>
+      <article class="beer-card reveal">
+        <img class="beer-img" src="assets/chopp-verde.jpg" alt="Chopes especiais Três Torres" />
+        <div class="beer-body">
+          <div class="beer-head"><h3>Galaxy Attack</h3><span class="beer-abv">Double Juicy IPA · 8,2%</span></div>
+          <p>Single Hop #1: explosão de lúpulo Galaxy, suculenta e potente.</p>
+        </div>
+      </article>
+      <article class="beer-card reveal">
+        <img class="beer-img" src="assets/drink.jpg" alt="Drink autoral da casa" />
+        <div class="beer-body">
+          <div class="beer-head"><h3>Drinks Autorais</h3><span class="beer-abv">Coquetelaria</span></div>
+          <p>Além do chope: drinks exclusivos criados pela casa para brindar.</p>
+        </div>
+      </article>
+    </div>
+
+    <p class="awards-note reveal">
+      E ainda: <strong>Johnny IPA</strong>, <strong>Nature Brut</strong>,
+      <strong>Jacu</strong> (Imperial Stout com café capixaba) e rótulos
+      sazonais que mudam com a temporada.
+    </p>
+  </section>
+
+  <!-- ===== COZINHA DE FOGO ===== -->
+  <section class="kitchen" id="cozinha">
+    <div class="kitchen-grid">
+      <div class="kitchen-text reveal">
+        <p class="section-eyebrow light">Cozinha de Fogo</p>
+        <h2>Chope direto da fábrica,<br />fogo direto na brasa</h2>
+        <p>
+          Ao lado da cervejaria, a <strong>Cozinha de Fogo Três Torres</strong> é
+          onde tudo se encontra: cortes nobres como <strong>ancho e chorizo</strong>,
+          hambúrgueres, petiscos e o chope mais fresco que você vai encontrar —
+          servido praticamente onde nasce.
+        </p>
+        <ul class="kitchen-list">
+          <li>Cortes nobres na brasa</li>
+          <li>Hambúrgueres artesanais</li>
+          <li>Chope fresco direto dos tanques</li>
+          <li>Growler station no estacionamento</li>
+        </ul>
+        <a href="#visite" class="btn btn-primary">Como chegar</a>
+      </div>
+      <div class="kitchen-media reveal">
+        <img class="kitchen-img" src="assets/tabua.jpg" alt="Tábua de petiscos com fritas, polenta e linguiças da Cozinha de Fogo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERIA ===== -->
+  <section class="gallery" id="galeria">
+    <div class="section-head reveal">
+      <p class="section-eyebrow">Do nosso Instagram</p>
+      <h2>@trestorrescervejaria</h2>
+      <p class="section-lead">Um gostinho do que te espera na Três Torres.</p>
+    </div>
+    <div class="gallery-grid">
+      <img class="gal-img g1" src="assets/latas.jpg" alt="Latas de cerveja Três Torres" />
+      <img class="gal-img g2" src="assets/chopp-lager.jpg" alt="Caneca de chope Três Torres" />
+      <img class="gal-img g3" src="assets/black-ipa.jpg" alt="Cerveja escura Três Torres" />
+      <img class="gal-img g4" src="assets/tabua.jpg" alt="Tábua de petiscos da Cozinha de Fogo" />
+      <img class="gal-img g5" src="assets/neipa.jpg" alt="Taça de NEIPA Três Torres" />
+      <img class="gal-img g6" src="assets/chopp-verde.jpg" alt="Chopes especiais Três Torres" />
+    </div>
+    <div class="gallery-cta reveal">
+      <a href="https://www.instagram.com/trestorrescervejaria/" target="_blank" rel="noopener" class="btn btn-ghost">Seguir no Instagram</a>
+    </div>
+  </section>
+
+  <!-- ===== AVALIAÇÕES ===== -->
+  <section class="reviews" id="avaliacoes">
+    <div class="section-head reveal">
+      <p class="section-eyebrow">Quem visita, recomenda</p>
+      <h2>4,8 estrelas, 511 avaliações</h2>
+      <div class="rating-hero reveal">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <span class="rating-num">4,8</span>
+        <span class="rating-count">no Google · 511 avaliações</span>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <blockquote class="review-card reveal">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>"Fiquei encantada com esse lugar. Ambiente lindo, amplo, arejado e muito agradável. A comida perfeita, saborosa, no ponto."</p>
+        <cite>— Mariana Taquete · Local Guide</cite>
+      </blockquote>
+      <blockquote class="review-card reveal">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>"Chopp top, comida ótima, atendimento nota 1000 e música boa. Fazer uma visita à área de produção é show, padrão acima da média."</p>
+        <cite>— Avaliação do Google</cite>
+      </blockquote>
+      <blockquote class="review-card reveal">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>"Comemos o hambúrguer da casa, que estava divino! Pedimos também uma sobremesa que estava impecável. Excelentes cervejas e drinks."</p>
+        <cite>— Matheus Oliveira · Local Guide</cite>
+      </blockquote>
+    </div>
+
+    <div class="bestseller reveal">
+      <span class="bestseller-tag">Mais pedido</span>
+      <strong>American IPA Double</strong>
+      <span class="bestseller-sub">o campeão de vendas da casa</span>
+    </div>
+  </section>
+
+  <!-- ===== VISITE / CONTATO ===== -->
+  <section class="visit" id="visite">
+    <div class="visit-grid">
+      <div class="visit-info reveal">
+        <p class="section-eyebrow light">Visite-nos</p>
+        <h2>Venha provar na fonte</h2>
+        <div class="visit-block">
+          <h4>Endereço</h4>
+          <p>BR-101, S/N — KM 203<br />São Carlos, João Neiva — ES<br />CEP 29680-000</p>
+        </div>
+        <div class="visit-block">
+          <h4>Contato</h4>
+          <p>
+            <a href="https://wa.me/5527997847034" target="_blank" rel="noopener">(27) 99784-7034</a> &nbsp;·&nbsp; <span class="tag-mini">Entrega disponível</span><br />
+            <a href="https://www.instagram.com/trestorrescervejaria/" target="_blank" rel="noopener">@trestorrescervejaria</a> &nbsp;·&nbsp;
+            <a href="https://www.facebook.com/trestorrescervejaria/" target="_blank" rel="noopener">Facebook</a>
+          </p>
+        </div>
+        <div class="visit-block">
+          <h4>Horário</h4>
+          <p>Aberto até as <strong>22:00</strong><br /><span class="muted">Confirme os dias e horários completos da Cozinha de Fogo</span></p>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=BR-101+KM+203+S%C3%A3o+Carlos+Jo%C3%A3o+Neiva+ES" target="_blank" rel="noopener" class="btn btn-primary">Abrir no Google Maps</a>
+      </div>
+      <div class="visit-map reveal">
+        <iframe
+          title="Localização Três Torres Cervejaria"
+          src="https://www.google.com/maps?q=BR-101%20KM%20203%20S%C3%A3o%20Carlos%20Jo%C3%A3o%20Neiva%20ES&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img class="logo-img footer-logo" src="assets/logo.jpg" alt="" aria-hidden="true" />
+        <div>
+          <strong>TRÊS TORRES CERVEJARIA</strong>
+          <p>João Neiva · Espírito Santo · Brasil</p>
+          <p><a href="https://wa.me/5527997847034" target="_blank" rel="noopener">(27) 99784-7034</a> · <a href="https://www.instagram.com/trestorrescervejaria/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/trestorrescervejaria/" target="_blank" rel="noopener">Facebook</a></p>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="Rodapé">
+        <a href="#historia">História</a>
+        <a href="#premios">Prêmios</a>
+        <a href="#cervejas">Cervejas</a>
+        <a href="#cozinha">Cozinha de Fogo</a>
+        <a href="#visite">Visite-nos</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Três Torres Cervejaria. Todos os direitos reservados.</p>
+      <p class="drink">BEBA COM MODERAÇÃO · VENDA E CONSUMO PROIBIDOS PARA MENORES DE 18 ANOS</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a href="https://wa.me/5527997847034" class="wa-float" target="_blank" rel="noopener" aria-label="Fale conosco no WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.6c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.9 1 1-4.8-.3-.4c-1-1.6-1.6-3.5-1.6-5.5C4.7 9.3 9.3 4.7 16 4.7S27.3 9.3 27.3 15 22.7 24.8 16 24.8zm5.6-7.8c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2c-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
